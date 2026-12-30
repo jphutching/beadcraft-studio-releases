@@ -1,18 +1,14 @@
 # BeadCraft Studio
 
-> **0.2.6 is published, and it is the build this page points at.**
+> **0.2.8 is published, and it is the build this page points at.**
 >
-> 0.2.6 opens a project that names a bead maker this build does not carry, stops renaming a
-> design behind your back, finds stock you counted under an older spelling, makes colour part
-> of a design's identity, lets you set the colour of a code the maker leaves open, and follows
-> the phone's own text size.
+> 0.2.8 stops the rename, copy and delete buttons covering your designs on a phone, clears the
+> home title, carries more beads from two makers, and keeps stock counts safer.
 >
-> Three things are open, and they are written here rather than smoothed over: the **Play
-> Protect classification** of the earlier v0.2.4 build is still unexplained; **permission to
-> redistribute the bead catalogue** has been drafted as a letter and has not been sent, so
-> none is granted (the build ships the maker's codes and names only, never an image or a
-> colour value); and **TalkBack has not been tested** against this build's chart. The Play
-> Protect history below is about v0.2.4; what is known about 0.2.6 is said in its own section.
+> Three things are open: the **Play Protect classification** of the earlier v0.2.4 build is
+> still unexplained; **no maker has given permission to redistribute the bead catalogue** (the
+> build ships makers' codes and names only, never an image or a colour value); and **TalkBack
+> has not been tested**.
 
 BeadCraft Studio is an Android app for beadwork charts. Paint a loom / square-stitch chart
 with real bead codes, count it, work out what to buy from what you already have, save the
@@ -24,9 +20,9 @@ account, no ads and no analytics.
 
 | | |
 |---|---|
-| newest release here | v0.2.6 (versionCode 14), published 2026-11-27 |
-| recommended for artists | **v0.2.6**, with the three opens named at the top of this page |
-| earlier builds | 0.2.5 (code 10) was never released; 0.2.4 (code 9) and older are superseded by 0.2.6 |
+| newest release here | v0.2.8 (versionCode 16), published 2026-12-30 |
+| recommended for artists | **v0.2.8**, with the three opens named at the top of this page |
+| earlier builds | 0.2.7 (code 15) and 0.2.5 (code 10) were never released; 0.2.6 (code 14) and older are superseded by 0.2.8 |
 
 The v0.2.4 files stay where they are. Earlier builds are not withdrawn and no asset has
 been removed; the box at the top is the recommendation.
@@ -34,7 +30,7 @@ been removed; the box at the top is the recommendation.
 ## What you need
 
 * Android 7.0 (API 24) or newer.
-* About 1 MB of free space. 0.2.6 is 173 KB.
+* About 1 MB of free space. 0.2.8 is 206 KB.
 
 ## What it asks for
 
@@ -49,12 +45,12 @@ Two permissions, and no others:
 
 It does not ask for storage, camera, location, contacts or phone access.
 
-## Installing 0.2.6
+## Installing 0.2.8
 
-* The app itself: [BeadCraftStudio-v0.2.6.apk](https://github.com/jphutching/beadcraft-studio-releases/releases/download/v0.2.6/BeadCraftStudio-v0.2.6.apk) — 172,904 bytes, SHA-256
-  `8ce0e72a5e553bc2268456109498f1e592672d027eb53cc36fbf7a5997dda759`.
+* The app itself: [BeadCraftStudio-v0.2.8.apk](https://github.com/jphutching/beadcraft-studio-releases/releases/download/v0.2.8/BeadCraftStudio-v0.2.8.apk) — 205,672 bytes, SHA-256
+  `242c033075b7ee959796fbbda7ea2e9d34dcc2a47cc5129ac41a5104bd30c1e9`.
 * The same app as one page you can open in any browser, to look without installing:
-  [BeadCraftStudio-v0.2.6.html](https://github.com/jphutching/beadcraft-studio-releases/releases/download/v0.2.6/BeadCraftStudio-v0.2.6.html).
+  [BeadCraftStudio-v0.2.8.html](https://github.com/jphutching/beadcraft-studio-releases/releases/download/v0.2.8/BeadCraftStudio-v0.2.8.html).
 * That release also carries `SHA256SUMS.txt`, so you can check both files yourself.
 
 Installing from the download:
@@ -67,9 +63,9 @@ Installing from the download:
 
 Or over adb, from a file you already have:
 
-    adb install -r BeadCraftStudio-v0.2.6.apk
+    adb install -r BeadCraftStudio-v0.2.8.apk
 
-Your designs are kept. 0.2.6 installs over an earlier build as an upgrade of the same app, not
+Your designs are kept. 0.2.8 installs over an earlier build as an upgrade of the same app, not
 as a second app, because every build from 0.1.0 onwards is signed with the same key.
 
 ## The two installation codes
@@ -77,20 +73,19 @@ as a second app, because every build from 0.1.0 onwards is signed with the same 
 Both are QR codes that carry an address for the app, and they are not the same thing.
 
 * **The permanent code** opens this repository's `/releases/latest` — whatever release GitHub
-  marks as latest. It never changes, and today it resolves to **v0.2.6**:
-  ![permanent code](https://github.com/jphutching/beadcraft-studio-releases/releases/download/v0.2.6/BeadCraftStudio-latest-qr.png)
-* **The pinned code** carries the address of one exact file — the 0.2.6 APK — so it keeps
+  marks as latest. It never changes, and today it resolves to **v0.2.8**:
+  ![permanent code](https://github.com/jphutching/beadcraft-studio-releases/releases/download/v0.2.8/BeadCraftStudio-latest-qr.png)
+* **The pinned code** carries the address of one exact file — the 0.2.8 APK — so it keeps
   working whatever `latest` later points at:
-  ![0.2.6 code](https://github.com/jphutching/beadcraft-studio-releases/releases/download/v0.2.6/BeadCraftStudio-v0.2.6-qr.png)
+  ![0.2.8 code](https://github.com/jphutching/beadcraft-studio-releases/releases/download/v0.2.8/BeadCraftStudio-v0.2.8-qr.png)
 
-The pinned code above was drawn from the download address GitHub published for that file once
-the release existed, so it resolves. A pinned code is the one to print or hand to someone; the
-permanent code follows whatever this page recommends.
+A pinned code is the one to print or hand to someone who needs this exact build; the permanent
+code follows whatever this page recommends.
 
 ## Play Protect, plainly
 
 This app does not come from Google Play, so Play Protect looks at it when it is installed.
-On a real phone, installing the build this page is about brought up Android's **"Harmful app
+On a real phone, installing v0.2.4 brought up Android's **"Harmful app
 blocked"** panel. That is a warning, not a routine scan: the phone told the person installing
 that Android had classified the app as harmful. An earlier version of this page described the
 same panel as something that "may offer to scan the file" and "can delay the install". That
@@ -101,11 +96,14 @@ why, has been obtained, so this page does not call the warning a mistake, does n
 app safe, and does not explain it away. The hold stays until the classification is answered
 and anything real behind it is fixed.
 
-What is known about 0.2.6: it was installed on a phone over adb, and Play Protect raised no
-panel. That is worth less than it sounds — an `adb install` does not take the same path as
-opening a downloaded file — so it does not settle the v0.2.4 warning, and this page does not
-treat it as if it did. Nobody has yet walked the download-and-tap path on 0.2.6 and recorded
-what the phone showed.
+What is known about 0.2.8: on 2026-12-30 it was downloaded from this repository and opened on a
+Samsung Galaxy S23 Ultra. Play Protect offered to scan the app, an **"App scan recommended"**
+message, and did not show the "Harmful app blocked" panel. The offer appeared again when the app
+was removed and the file was opened again. If you see it, let the scan run. This is one phone, and it does
+not explain the v0.2.4 warning.
+
+**Do not uninstall BeadCraft to update it.** Removing the app deletes the designs saved in it.
+Installing the new version over the old one keeps them.
 
 **Do not turn Play Protect off to install this app**, and do not ignore a harmful-app
 warning: if Play Protect says a file is unsafe, stop and don't install it. Nothing on this
@@ -132,8 +130,8 @@ Android adds two screens to that flow, which the app does not control:
 
 * **"Update this app?"** — Android's installer asks before replacing the app. Nothing is
   replaced until you tap it.
-* **Play Protect** — the warning described above, shown against the downloaded file. On this
-  build it can block the install, not only hold it up.
+* **Play Protect** — the warning described above, shown against the downloaded file. On an
+  earlier build it blocked the install rather than only holding it up.
 
 The **look for a newer build once a day** switch (off by default) reads one published release
 note at most once a day, when no other sheet is open in front of you. It never installs
@@ -149,9 +147,22 @@ Every version has been signed with one key (certificate SHA-256
 build that is not signed with it. That is what makes a build from here an upgrade of the last
 one rather than a second app.
 
-## What version 0.2.6 is
+## What version 0.2.8 is
 
-0.2.6 is about files and colours that already exist.
+* **Your design list is readable on a phone.** Rename, copy and delete sat on top of a design's
+  name and details. They now move to their own line when there is no room beside them.
+* **The home title is clear.** The face beside it no longer covers the word.
+* **More beads.** 3,290 codes in 11 lines: MIYUKI Delica 11/0 and six sizes of round rocailles
+  (3,199 codes), and four sizes of PRECIOSA rocailles (91 codes), each read from its maker's own
+  pages. TOHO is not in this build.
+* **Safer stock counts.** One bead counted under two spellings is no longer lost, a zero cannot
+  wipe an unsettled count, and two different beads cannot be added into one total.
+* A design made in 0.1.0 opens with the same beads, colours and size, and shows a new revision
+  code.
+
+## What version 0.2.6 was
+
+0.2.6 was about files and colours that already exist.
 
 * **A project made for a bead maker this build does not carry opens, and can be exported as it
   is.** Its codes, names and bead sizes are read from the maker row and bead rows written
@@ -172,12 +183,11 @@ one rather than a second app.
 * **The catalogue is guarded.** A build refuses to ship a row with no source, a colour the
   maker did not publish, or a row credited to the wrong maker.
 
-The catalogue is MIYUKI Delica 11/0, 1,288 codes, read from the manufacturer's own pages. TOHO
-and PRECIOSA are not in this build.
+Its catalogue was MIYUKI Delica 11/0 only, 1,288 codes.
 
 ## What version 0.2.4 was
 
-0.2.4 changes one thing:0.2.4 changes one thing: the version number. It is 0.2.3, raised, so that the repaired update
+0.2.4 changes one thing: the version number. It is 0.2.3, raised, so that the repaired update
 path could be tried on a phone from a build already in the field. Everything below arrived in
 0.2.3 and is what 0.2.4 contains.
 
@@ -207,17 +217,16 @@ path could be tried on a phone from a build already in the field. Everything bel
 * Bead codes and names come from the maker's catalogue. The colour a code is drawn in is the
   one **you** set, not one the maker published: it is a reference, and your beads and your
   screen will differ. Anything shipped from a catalogue has its terms printed on the key page
-  of every PDF. Permission to redistribute the MIYUKI code list is not granted; the letter
-  asking for it is drafted and has not been sent.
+  of every PDF. No maker has given permission to
+  redistribute its code list.
 * Nothing in the app has been checked against a physically stitched piece. Counts, sizes and
   the buy list are arithmetic on the chart.
-* Fuse beads (Perler and similar) are in the catalogue and can be counted, but the layouts
-  this build draws are loom / square stitch and flat peyote.
+* The catalogue is seed beads only. The layouts this build draws are loom / square stitch and
+  flat peyote.
 
 ## Earlier versions
 
-v0.2.4 · v0.2.3 · v0.2.2 · v0.2.1 · v0.1.0 — still in this repository for the record. The
-hold described above was against v0.2.4; 0.2.6 is the build this page recommends, with the
-three opens at the top of the page still open. 0.2.5 was signed and never released.
+v0.2.6 · v0.2.4 · v0.2.3 · v0.2.2 · v0.2.1 · v0.1.0 — still in this repository for the record.
+0.2.7 and 0.2.5 were signed and never released.
 
 Source is private; this repository holds install files only.
